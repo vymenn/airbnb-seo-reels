@@ -1,4 +1,5 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {AirbnbNoContract, AIRBNB_FRAMES} from './AirbnbNoContract';
-export const RemotionRoot: React.FC = () => (<><Composition id="AirbnbNoContract" component={AirbnbNoContract} durationInFrames={AIRBNB_FRAMES} fps={30} width={1080} height={1920} /></>);
+import {Heater3am, HEATER_FRAMES} from './Heater3am';
+export const RemotionRoot: React.FC = () => (<><Composition id="AirbnbNoContract" component={AirbnbNoContract} durationInFrames={AIRBNB_FRAMES} fps={30} width={1080} height={1920} /><Composition id="Heater3am" component={Heater3am} durationInFrames={HEATER_FRAMES} fps={30} width={1080} height={1920} /></>);

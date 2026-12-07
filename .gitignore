@@ -1,3 +1,5 @@
 node_modules
 out
 bundle
+
+public/heater3am/*.wav

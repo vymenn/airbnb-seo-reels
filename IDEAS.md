@@ -1,8 +1,7 @@
 # Backlog (pick the first with status TODO; mark DONE with date + folder when published)
 Format: hook (3s of tension) | scene | comic twist | SEO link.  Each avatar = its own ElevenLabs voice.
 
-1. TODO | 3 ديال الليل، الكونسيرج كيعيط: اجي دابا | المضيف كيجري للدار | الضيف نسي كيفاش كيشعل السخان | كتعرف شكون كتكري ليه
-   (in progress, not published: see reels/Heater3am/RESUME.md - reuse the voice takes, do not regenerate)
+1. DONE | 3 ديال الليل، الكونسيرج كيعيط: اجي دابا | المضيف كيجري للدار | الضيف نسي كيفاش كيشعل السخان | كتعرف شكون كتكري ليه (2026-12-07, reels/Heater3am, scheduled 2026-12-08 18:00)
 2. TODO | البوليس حدا الدار فالليل | الجارة صورات | البوليس جا يردّ بورتفوي الضيف | اختيار الضيوف من طلبات كثيرة
 3. TODO | الضيف ما بقاش كيجاوب | المضيف كيعيط وكيعيط | التلفون ماتا | التواصل قبل الحجز
 4. TODO | حجزو ليك 2 وجاو 4 | وصول زايد | قواعد البيت فالإعلان | وصف واضح

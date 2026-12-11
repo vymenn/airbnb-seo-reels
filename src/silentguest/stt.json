@@ -1,0 +1,560 @@
+[
+  {
+    "text": "جاوبي",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.58
+  },
+  {
+    "text": "عافاك",
+    "type": "word",
+    "start": 0.94,
+    "end": 1.26
+  },
+  {
+    "text": "جاوبي",
+    "type": "word",
+    "start": 1.3,
+    "end": 1.72
+  },
+  {
+    "text": "الضيفة",
+    "type": "word",
+    "start": 2.02,
+    "end": 2.36
+  },
+  {
+    "text": "غبرات",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.92
+  },
+  {
+    "text": "حجزات",
+    "type": "word",
+    "start": 3.58,
+    "end": 4.04
+  },
+  {
+    "text": "عندي",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.52
+  },
+  {
+    "text": "وقالت",
+    "type": "word",
+    "start": 4.78,
+    "end": 5.16
+  },
+  {
+    "text": "جاية",
+    "type": "word",
+    "start": 5.18,
+    "end": 5.44
+  },
+  {
+    "text": "العشية",
+    "type": "word",
+    "start": 5.46,
+    "end": 6.06
+  },
+  {
+    "text": "ومن",
+    "type": "word",
+    "start": 6.46,
+    "end": 6.7
+  },
+  {
+    "text": "تما",
+    "type": "word",
+    "start": 6.76,
+    "end": 7.26
+  },
+  {
+    "text": "والو",
+    "type": "word",
+    "start": 7.76,
+    "end": 8.36
+  },
+  {
+    "text": "يمكن",
+    "type": "word",
+    "start": 9.08,
+    "end": 9.4
+  },
+  {
+    "text": "لقات",
+    "type": "word",
+    "start": 9.44,
+    "end": 9.76
+  },
+  {
+    "text": "دار",
+    "type": "word",
+    "start": 9.8,
+    "end": 9.96
+  },
+  {
+    "text": "حسن",
+    "type": "word",
+    "start": 10.02,
+    "end": 10.3
+  },
+  {
+    "text": "من",
+    "type": "word",
+    "start": 10.34,
+    "end": 10.46
+  },
+  {
+    "text": "داري",
+    "type": "word",
+    "start": 10.5,
+    "end": 10.92
+  },
+  {
+    "text": "وأنا",
+    "type": "word",
+    "start": 12.28,
+    "end": 12.58
+  },
+  {
+    "text": "مسحت",
+    "type": "word",
+    "start": 12.64,
+    "end": 13.28
+  },
+  {
+    "text": "وطيبت",
+    "type": "word",
+    "start": 13.74,
+    "end": 14.46
+  },
+  {
+    "text": "وحتى",
+    "type": "word",
+    "start": 14.84,
+    "end": 15.32
+  },
+  {
+    "text": "الورد",
+    "type": "word",
+    "start": 15.34,
+    "end": 15.74
+  },
+  {
+    "text": "شريت",
+    "type": "word",
+    "start": 15.82,
+    "end": 16.239
+  },
+  {
+    "text": "سلام",
+    "type": "word",
+    "start": 17.58,
+    "end": 17.88
+  },
+  {
+    "text": "أختي",
+    "type": "word",
+    "start": 17.92,
+    "end": 18.26
+  },
+  {
+    "text": "سمحي",
+    "type": "word",
+    "start": 18.68,
+    "end": 18.98
+  },
+  {
+    "text": "ليا",
+    "type": "word",
+    "start": 19.02,
+    "end": 19.26
+  },
+  {
+    "text": "التليفون",
+    "type": "word",
+    "start": 19.5,
+    "end": 19.94
+  },
+  {
+    "text": "طفى",
+    "type": "word",
+    "start": 20,
+    "end": 20.14
+  },
+  {
+    "text": "ليا",
+    "type": "word",
+    "start": 20.18,
+    "end": 20.34
+  },
+  {
+    "text": "في",
+    "type": "word",
+    "start": 20.38,
+    "end": 20.42
+  },
+  {
+    "text": "الطريق",
+    "type": "word",
+    "start": 20.46,
+    "end": 20.88
+  },
+  {
+    "text": "طفى!",
+    "type": "word",
+    "start": 21.48,
+    "end": 21.84
+  },
+  {
+    "text": "وأنا",
+    "type": "word",
+    "start": 22.28,
+    "end": 22.44
+  },
+  {
+    "text": "قلبت",
+    "type": "word",
+    "start": 22.5,
+    "end": 22.78
+  },
+  {
+    "text": "عليك",
+    "type": "word",
+    "start": 22.82,
+    "end": 23
+  },
+  {
+    "text": "في",
+    "type": "word",
+    "start": 23.02,
+    "end": 23.08
+  },
+  {
+    "text": "الفيسبوك",
+    "type": "word",
+    "start": 23.1,
+    "end": 23.76
+  },
+  {
+    "text": "وعند",
+    "type": "word",
+    "start": 23.98,
+    "end": 24.24
+  },
+  {
+    "text": "خالتي",
+    "type": "word",
+    "start": 24.32,
+    "end": 24.84
+  },
+  {
+    "text": "عند",
+    "type": "word",
+    "start": 25.38,
+    "end": 25.56
+  },
+  {
+    "text": "خالتك!",
+    "type": "word",
+    "start": 25.64,
+    "end": 26.1
+  },
+  {
+    "text": "المهم",
+    "type": "word",
+    "start": 26.6,
+    "end": 27.08
+  },
+  {
+    "text": "عندك",
+    "type": "word",
+    "start": 27.68,
+    "end": 27.96
+  },
+  {
+    "text": "شي",
+    "type": "word",
+    "start": 28.02,
+    "end": 28.1
+  },
+  {
+    "text": "شارجور؟",
+    "type": "word",
+    "start": 28.18,
+    "end": 28.68
+  },
+  {
+    "text": "بغيت",
+    "type": "word",
+    "start": 30.06,
+    "end": 30.32
+  },
+  {
+    "text": "غير",
+    "type": "word",
+    "start": 30.38,
+    "end": 30.54
+  },
+  {
+    "text": "الضيفة",
+    "type": "word",
+    "start": 30.56,
+    "end": 30.9
+  },
+  {
+    "text": "كتجوب",
+    "type": "word",
+    "start": 30.96,
+    "end": 31.52
+  },
+  {
+    "text": "واش",
+    "type": "word",
+    "start": 32.02,
+    "end": 32.159
+  },
+  {
+    "text": "هادشي",
+    "type": "word",
+    "start": 32.18,
+    "end": 32.479
+  },
+  {
+    "text": "بزاف؟",
+    "type": "word",
+    "start": 32.52,
+    "end": 33.12
+  },
+  {
+    "text": "والحل",
+    "type": "word",
+    "start": 34.08,
+    "end": 34.54
+  },
+  {
+    "text": "هضري",
+    "type": "word",
+    "start": 35.06,
+    "end": 35.28
+  },
+  {
+    "text": "مع",
+    "type": "word",
+    "start": 35.34,
+    "end": 35.46
+  },
+  {
+    "text": "الضيف",
+    "type": "word",
+    "start": 35.48,
+    "end": 35.76
+  },
+  {
+    "text": "من",
+    "type": "word",
+    "start": 35.8,
+    "end": 35.9
+  },
+  {
+    "text": "قبل",
+    "type": "word",
+    "start": 35.96,
+    "end": 36.2
+  },
+  {
+    "text": "امتى",
+    "type": "word",
+    "start": 36.52,
+    "end": 36.76
+  },
+  {
+    "text": "غيوصل",
+    "type": "word",
+    "start": 36.82,
+    "end": 37.24
+  },
+  {
+    "text": "ورقم",
+    "type": "word",
+    "start": 37.6,
+    "end": 37.9
+  },
+  {
+    "text": "آخر",
+    "type": "word",
+    "start": 38,
+    "end": 38.3
+  },
+  {
+    "text": "إلا",
+    "type": "word",
+    "start": 38.48,
+    "end": 38.66
+  },
+  {
+    "text": "طفى",
+    "type": "word",
+    "start": 38.72,
+    "end": 38.84
+  },
+  {
+    "text": "التليفون",
+    "type": "word",
+    "start": 38.84,
+    "end": 39.42
+  },
+  {
+    "text": "ومن",
+    "type": "word",
+    "start": 39.86,
+    "end": 40.06
+  },
+  {
+    "text": "بعد",
+    "type": "word",
+    "start": 40.12,
+    "end": 40.4
+  },
+  {
+    "text": "Airbnb",
+    "type": "word",
+    "start": 40.76,
+    "end": 41.5
+  },
+  {
+    "text": "SEO",
+    "type": "word",
+    "start": 41.74,
+    "end": 42.36
+  },
+  {
+    "text": "عنوان",
+    "type": "word",
+    "start": 42.76,
+    "end": 43.08
+  },
+  {
+    "text": "واضح",
+    "type": "word",
+    "start": 43.14,
+    "end": 43.52
+  },
+  {
+    "text": "صور",
+    "type": "word",
+    "start": 43.84,
+    "end": 44.1
+  },
+  {
+    "text": "مزيانين",
+    "type": "word",
+    "start": 44.16,
+    "end": 44.7
+  },
+  {
+    "text": "ومعلومات",
+    "type": "word",
+    "start": 45.02,
+    "end": 45.52
+  },
+  {
+    "text": "مكتوبة",
+    "type": "word",
+    "start": 45.56,
+    "end": 46.04
+  },
+  {
+    "text": "باش",
+    "type": "word",
+    "start": 46.32,
+    "end": 46.46
+  },
+  {
+    "text": "الإعلان",
+    "type": "word",
+    "start": 46.5,
+    "end": 46.94
+  },
+  {
+    "text": "يبان",
+    "type": "word",
+    "start": 46.98,
+    "end": 47.24
+  },
+  {
+    "text": "في",
+    "type": "word",
+    "start": 47.28,
+    "end": 47.32
+  },
+  {
+    "text": "البحث",
+    "type": "word",
+    "start": 47.34,
+    "end": 47.72
+  },
+  {
+    "text": "ملي",
+    "type": "word",
+    "start": 48.18,
+    "end": 48.34
+  },
+  {
+    "text": "كيكثروا",
+    "type": "word",
+    "start": 48.38,
+    "end": 48.78
+  },
+  {
+    "text": "الطلبات",
+    "type": "word",
+    "start": 48.8,
+    "end": 49.36
+  },
+  {
+    "text": "كتختاري",
+    "type": "word",
+    "start": 49.6,
+    "end": 50.04
+  },
+  {
+    "text": "شكون",
+    "type": "word",
+    "start": 50.08,
+    "end": 50.28
+  },
+  {
+    "text": "تكري",
+    "type": "word",
+    "start": 50.32,
+    "end": 50.6
+  },
+  {
+    "text": "ليه",
+    "type": "word",
+    "start": 50.64,
+    "end": 50.84
+  },
+  {
+    "text": "الرابط",
+    "type": "word",
+    "start": 51.2,
+    "end": 51.58
+  },
+  {
+    "text": "في",
+    "type": "word",
+    "start": 51.62,
+    "end": 51.68
+  },
+  {
+    "text": "الbio",
+    "type": "word",
+    "start": 51.7,
+    "end": 52.02
+  }
+]

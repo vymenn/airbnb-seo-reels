@@ -55,3 +55,45 @@ def main():
 
 
 main()
+
+
+def words():
+    """captions use the script spelling; timings come from the transcription, matched take by take."""
+    import difflib, re
+    stt = [x for x in json.load(open('src/silentguest/stt.json', encoding='utf-8')) if x.get('type', 'word') == 'word']
+    T = json.load(open('src/silentguest/timing.json'))
+    norm = lambda s: re.sub(r'[^\w]', '', s).replace('أ', 'ا').replace('إ', 'ا')
+    out = []
+    for ti, (spk, _, text) in enumerate(TAKES):
+        lo, hi = T['offsets'][ti] - 0.15, T['ends'][ti] + 0.15
+        heard = [x for x in stt if lo <= (x['start'] + x['end']) / 2 <= hi]
+        toks = text.split()
+        times = [None] * len(toks)
+        if len(heard) == len(toks):
+            times = [(h['start'], h['end']) for h in heard]
+        else:
+            m = difflib.SequenceMatcher(a=[norm(t) for t in toks], b=[norm(h['text']) for h in heard], autojunk=False)
+            for a, b, n in m.get_matching_blocks():
+                for k in range(n):
+                    times[a + k] = (heard[b + k]['start'], heard[b + k]['end'])
+            k = 0
+            while k < len(toks):
+                if times[k] is None:
+                    j = k
+                    while j < len(toks) and times[j] is None:
+                        j += 1
+                    s = times[k - 1][1] if k else T['offsets'][ti]
+                    e = times[j][0] if j < len(toks) else T['ends'][ti]
+                    step = max(0.12, (e - s) / (j - k))
+                    for q in range(k, j):
+                        times[q] = (s + step * (q - k), s + step * (q - k + 1))
+                    k = j
+                else:
+                    k += 1
+        print(ti, len(toks), len(heard))
+        for i, (w, (s, e)) in enumerate(zip(toks, times)):
+            out.append({'w': w, 's': round(s, 3), 'e': round(e, 3), 'spk': spk, 'take': ti, 'i': i})
+    json.dump(out, open('src/silentguest/words.json', 'w'), ensure_ascii=False)
+
+
+words()
